@@ -1,0 +1,13 @@
+# built binaries
+scalar
+bench
+bench_avx2
+bench_osl
+bench_osl_avx
+downsample
+multilook
+multilook_avx2
+# object files and outputs
+*.o
+*.pgm
+*.png.tmp
